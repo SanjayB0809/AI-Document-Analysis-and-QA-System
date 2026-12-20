@@ -1,0 +1,7 @@
+fastembed
+qdrant-client
+langchain-groq
+python-dotenv
+supabase
+streamlit
+pypdf
