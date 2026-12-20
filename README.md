@@ -5,4 +5,4 @@ An AI-powered document analysis and question-answering system built using Python
 
 ![image alt](https://github.com/SanjayB0809/AI-Document-Analysis-and-QA-System/blob/4952b0e2e0ec3d52aa90aea91d4fd47e52132e6e/Screenshots/Screenshot%202026-12-20%20123019.png)
 
-![image alt]()
+![image alt](https://github.com/SanjayB0809/AI-Document-Analysis-and-QA-System/blob/efb149fe07d0b986fe2f9f2ac588d3520db52558/Screenshots/Screenshot%202026-12-20%20123140.png)
